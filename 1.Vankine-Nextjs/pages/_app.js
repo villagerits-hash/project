@@ -1,3 +1,4 @@
+import '../components/layout/header/Header6.css'
 import Preloader from "@/components/elements/Preloader"
 import { useEffect, useState } from "react"
 import 'swiper/css'

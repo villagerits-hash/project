@@ -1,0 +1,23 @@
+.hamburger_menu {
+  display: none;
+}
+
+@media (max-width: 992px) {
+  .hamburger_menu {
+    display: block;
+  }
+
+  .main_header_content {
+    display: none;
+  }
+
+  .main_header_content.active {
+    display: block;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 99;
+  }
+}
